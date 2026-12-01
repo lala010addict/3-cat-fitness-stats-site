@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3-Cat Fitness Stats Support</title>
+<style>
+  :root { --bg: #ffffff; --text: #1c1c1e; --muted: #6e6e73; --accent: #c98a00; --card: #f2f2f7; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #000000; --text: #f2f2f7; --muted: #a1a1a6; --accent: #fac43d; --card: #1c1c1e; } }
+  body { background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; margin: 0; padding: 32px 16px; }
+  main { max-width: 680px; margin: 0 auto; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+  header img { width: 72px; height: 72px; border-radius: 16px; }
+  h1 { font-size: 28px; margin: 0; }
+  h2 { font-size: 20px; margin: 28px 0 8px; }
+  .muted { color: var(--muted); margin: 0; }
+  .card { background: var(--card); border-radius: 16px; padding: 16px 20px; margin: 12px 0; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="3-Cat Fitness Stats icon">
+    <div>
+      <h1>3-Cat Fitness Stats</h1>
+      <p class="muted">Surf, sleep and workout totals from Apple Health</p>
+    </div>
+  </header>
+
+  <h2>Contact</h2>
+  <p>Questions, bugs or ideas: <a href="mailto:succulentsbycandice@gmail.com">succulentsbycandice@gmail.com</a></p>
+
+  <h2>Common questions</h2>
+  <div class="card">
+    <strong>My stats are empty.</strong>
+    <p>Open iPhone Settings &gt; Health &gt; Data Access &amp; Devices &gt; 3-Cat Stats and turn on all categories.</p>
+  </div>
+  <div class="card">
+    <strong>My sleep comes from the wrong device.</strong>
+    <p>In the app, go to Settings &gt; Sleep Source and pick Oura, WHOOP or Apple Watch. Make sure that app has Apple Health sync turned on.</p>
+  </div>
+  <div class="card">
+    <strong>A session is counted twice.</strong>
+    <p>Rings and straps sometimes log their own copy of a workout. In Settings &gt; Workout Sources, turn off the app that adds the extra copy.</p>
+  </div>
+  <div class="card">
+    <strong>I changed old data in Apple Health and the app did not update.</strong>
+    <p>Use Settings &gt; Reload All Health Data.</p>
+  </div>
+
+  <p><a href="privacy.html">Privacy Policy</a></p>
+</main>
+</body>
+</html>
